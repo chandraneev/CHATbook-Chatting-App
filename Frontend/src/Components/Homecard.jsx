@@ -5,7 +5,6 @@ import { TiTickOutline } from "react-icons/ti";
 import { TiTick } from "react-icons/ti";
 import { Chattingstore } from "../Store/Chatting-store.jsx";
 import { useRef, useContext, useEffect } from "react";
-import Photo2 from "../assets/Photo2.jpg";
 
 function Homecard(){
     let {userdata,conversations,setreciverid,userdetail,userdetails,messages,Sendmessage,onlineUsers} = useContext(Chattingstore);
@@ -65,7 +64,6 @@ function Homecard(){
                     {onlineUsers[String(conversation.otheruser._id)]
                     ? <pre className="usersts">Online</pre>
                     : <pre className="usersts2">Offline</pre>}
-                    
                 </div>
                 {conversation.unreadCount > 0 && (
                 <div className="msgcount">{conversation.unreadCount}</div>

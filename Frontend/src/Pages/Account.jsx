@@ -7,7 +7,6 @@ import Information from '../Components/Information.jsx';
 import { FaCircleInfo } from "react-icons/fa6";
 import { LuLogOut } from "react-icons/lu";
 import { FaEdit } from "react-icons/fa";
-import Photo2 from "../assets/Photo2.jpg";
 
 
 function Account (){

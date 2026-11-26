@@ -8,7 +8,6 @@ import { MdAccountCircle } from "react-icons/md";
 import { IoIosSend } from "react-icons/io";
 import { TiTickOutline } from "react-icons/ti";
 import { TiTick } from "react-icons/ti";
-import Photo2 from "../assets/Photo2.jpg";
 
 function Search (){
     let {searchuser,Searchusers,setreciverid,userdetail,userdetails,Sendmessage,messages,userdata,onlineUsers} = useContext(Chattingstore);
