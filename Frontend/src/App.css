@@ -1,0 +1,1161 @@
+html,body{
+    background-color:rgb(34, 33, 33);
+}
+#root{
+     background-color:rgb(34, 33, 33);
+}
+.regiscon{
+    width: 50%;
+    margin-left: 25%;
+    margin-bottom: 2%;
+    margin-top: 1%;
+    color: rgb(4, 240, 4);
+    background-color: rgb(20, 20, 20);
+    border-radius: 10px;
+    padding: 20px;
+}
+.logincon{
+    width: 50%;
+    margin-left: 15%;
+    color: rgb(4, 240, 4);
+    background-color: rgb(20, 20, 20);
+    border-radius: 10px;
+    padding: 20px;
+}
+.forgotpass{
+    width: 50%;
+    margin-left: 35%;
+    margin-top: 1%;
+    display: flex;
+    justify-content: end;
+}
+.decor{
+    text-decoration: none;
+}
+.brandname{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(4, 240, 4);
+    margin-top: 15%;
+}
+.brandnamereg{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(4, 240, 4);
+    margin-top: 1%;
+}
+.sendbtn{
+    display: flex;
+    margin-bottom: 3%;
+}
+.navcon1{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: rgb(4, 240, 4);
+    background-color: black;
+    padding: 10px;
+}
+.navbar-brand{
+    color: rgb(4, 240, 4);
+}
+.navname{
+    width: 10%;
+    display: flex;
+    justify-content: center;
+}
+.navsearch{
+    width: 40%;
+    display: flex;
+    gap: 5px;
+}
+.search{
+    width: 75%;
+    border: 2px solid rgb(4, 240, 4);
+    border-radius: 5px;
+}
+.searchbox{
+    width: 100%;
+    height: 100%;
+}
+.button{
+    color: black;
+    font-weight: 600;
+    background-color: rgb(4, 240, 4);
+    border: 2px solid rgb(4, 240, 4);
+    border-radius: 5px;
+    padding: 5px;
+}
+.shipbutton{
+    height: 30px;
+    color: black;
+    font-weight: 600;
+    background-color: rgb(4, 240, 4);
+    border: 2px solid rgb(4, 240, 4);
+    border-radius: 5px;
+    margin-top: 15px;
+    margin-right: 12px;
+}
+.button:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+}
+.button2{
+    color: black;
+    font-weight: 600;
+    font-size: small;
+    background-color: rgb(4, 240, 4);
+    border: 2px solid rgb(4, 240, 4);
+    border-radius: 5px;
+    padding: 3px;
+}
+.navitem{
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+}
+.count{
+    display: flex;
+}
+.countdiv{
+    width: 15px;
+    height: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: small;
+    font-weight: bolder;
+    border-radius: 50%;
+    color: black;
+    background-color: orangered;
+}
+.navcon2{
+    width: 100%;
+    display: flex;
+    justify-content:baseline;
+    gap: 30px;
+    color: orangered;
+    background-color: rgb(14, 14, 14);
+    padding: 5px;
+    padding-left: 70px;
+}
+.welmsg{
+    color: rgb(4, 240, 4);
+    
+    padding-top: 4px;
+    padding-bottom: 4px;
+    text-align: center;
+}
+.welmsg1{
+    color: rgb(4, 240, 4);
+    padding-left: 12px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    white-space: normal;
+}
+.icon{
+    margin-right: 6px;
+}
+.icon1{
+    color: rgb(139, 255, 139);
+    font-size: 20px;
+    cursor: pointer;
+}
+.icon1:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+}
+.icon2{
+    color: rgb(4, 240, 4);
+    font-size: 45px;
+}
+.icon3{
+    color: rgb(4, 240, 4);
+    font-size: 170px;
+}
+.icon5{
+    color: red;
+    font-size: 35px;
+}
+.icon5:hover{
+    transform: scale(1.1);
+}
+.biogap{
+    margin-bottom: 8%;
+}
+.nav-link:hover{
+    transform: scale(1.1);
+}
+.profilepic{
+    font-size: 150px;
+    color: rgb(4, 240, 4);
+}
+.profilepic:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+}
+.profilepicdiv{
+    display: flex;
+    justify-content: end;
+}
+.outerdiv{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+#innerdivleft{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    align-items: center;
+    gap: 20px;
+    margin-top: 2%;
+}
+#innerdivleftinfo{
+    width: 38%;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    align-items: center;
+    gap: 20px;
+    margin-top: 3%;
+}
+#innerdivleftpayment{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    align-items: center;
+    gap: 20px;
+    margin-top: 2%;
+}
+#innerdivright{
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: orangered;
+    border-radius:5px;
+    gap: 5px;
+    margin-top: 2%;
+    margin-bottom: 4%;
+}
+#innerdivrightacc{
+    width: 58%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(4, 240, 4);
+    border-radius:5px;
+    gap: 5px;
+    margin-top: 3%;
+}
+.innerdiv1{
+    width: 80%;
+}
+#upperdiv{
+    background-color: rgb(14, 14, 14);
+    border-radius: 5px;
+    padding: 8px;
+}
+#lowerdiv1,#lowerdiv2,#lowerdiv3,#lowerdiv4,#lowerdiv5,#lowerdiv6{
+    color: rgb(4, 240, 4);
+    background-color: black;
+    border: 2px solid rgb(4, 240, 4);
+}
+#lowerdiv1:hover{
+    transform: scale(1.1);
+}
+#lowerdiv6:hover{
+    color: black;
+    background-color: red;
+    font-weight: bold;
+    cursor: pointer;
+}
+#information1, #information2, #information3, #information4, #information5, #information6, #information7, #information8, #information9{
+    padding-bottom: 20px;
+}
+#infoname1, #infoname2, #infoname3, #infoname4, #infoname5, #infoname6, #infoname7, #infoname8, #infoname9{
+    font-weight: bold;
+}
+.userinfodiv{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    padding-left: 12px;
+    background-color: rgb(14, 14, 14);
+    border-radius: 7px;
+}
+center{
+    font-size: xx-large;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+.homecard{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-bottom: 13px;
+}
+.homecard1{
+    color: rgb(4, 240, 4);
+    background-color: rgb(14, 14, 14);
+    width: 26%;
+    height: 650px;
+    margin-top: 0.7%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.homecard1::-webkit-scrollbar{
+    background: black;
+    border-radius: 10px;
+}
+.homecard2{
+    color: rgb(4, 240, 4);
+    background-color: rgb(14, 14, 14);
+    width: 45%;
+    height: 650px;
+    margin-top: 0.7%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+.homecard3{
+    color: rgb(4, 240, 4);
+    background-color: rgb(14, 14, 14);
+    width: 26%;
+    height: 650px;
+    margin-top: 0.7%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+.userdiv{
+    background-color: black;
+    width: 95%;
+    margin-top: 4%;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 12px;
+}
+.userdiv:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.userprofilepic{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-left: 4%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.myprofilepic{
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.myinfo{
+    background-color: black;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    width: 92%;
+    padding-top: 4%;
+    padding-left: 3%;
+}
+.mybio{
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow-wrap: break-word;
+    white-space: pre-line;
+    width: 95%;
+}
+.usernamests{
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    margin-left: 4%;
+    margin-top: 1%;
+}
+.username{
+    color: rgb(4, 240, 4);
+    margin-bottom: 0%;
+    font-weight: bold;
+    font-size: 17px;
+}
+.usernamechat{
+    display: flex;
+    flex-direction: column;
+    margin-left: 4%;
+    margin-top: 3%;
+    width: 78%;
+}
+.usersts{
+    color: rgb(150, 252, 150);
+    margin-bottom: 0%;
+}
+.usersts2{
+    color: red;
+    margin-bottom: 0%;
+}
+.line{
+    width: 95%;
+    margin-left: 2.5%;
+    margin-bottom: 4px;
+}
+.chatprofilepic{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-left: 4%;
+    margin-top: 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.chatstsbox{
+    display: flex;
+    height: 58px;
+}
+.status{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: rgb(139, 255, 139);
+    margin-top: 4.5%;
+}
+.status2{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: red;
+    margin-top: 4.5%;
+}
+.massagediv{
+    width: 95%;
+    height: 9%;
+    display: flex;
+    margin-left: 2.5%;
+}
+.messageinput{
+    width: 87%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.sendbtnout{
+    width: 13%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form-control {
+    background-color: black !important;
+    color: white !important;
+    border: 2px solid rgb(4, 240, 4) !important;
+    padding: 2% !important;
+    resize: none !important;
+    height: 50px !important;
+}
+.form-control::placeholder {
+    color: gray !important;
+}
+.form-control::-webkit-scrollbar{
+    background: black;
+    border-radius: 10px;
+}
+.icon4{
+    color: rgb(2, 214, 2);
+    font-size: 40px;
+}
+.sendbtnin{
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(139, 255, 139);
+    margin-left: 10px;
+}
+.sendbtnin:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.msgbox{
+    width: 95%;
+    height: 77%;
+    margin-left: 2.5%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+.msgbox::-webkit-scrollbar{
+    background: black;
+    border-radius: 10px;
+}
+.recivermsg{
+    display: flex;
+    background-color: black;
+    width: 45%;
+    padding: 10px;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    border-radius: 8px;
+}
+.sendermsg{
+    display: flex;
+    background-color: rgb(4, 240, 4);
+    color: black;
+    width: 45%;
+    padding: 8px;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    border-radius: 8px;
+    font-weight: 120px;
+    margin-left: 53%;
+}
+.recivetime{
+    margin-bottom: 3%;
+    color: rgb(157, 157, 157);
+}
+.sendtime{
+    margin-bottom: 3%;
+    color: rgb(157, 157, 157);
+    margin-left: 74%;
+}
+.msgcount{
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: rgb(4, 240, 4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-weight: bold;
+}
+.footer1{
+    width: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+    background-color: rgb(34, 34, 92);
+}
+.footer2{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(9, 9, 69);
+}
+.content{
+    width: 25%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+.footer3{
+    width: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(2, 2, 36);
+}
+.highlt{
+    font-size: 17px;
+    color: rgb(139, 255, 139);
+}
+.imgbox{
+    width: 100%;
+    height: 300px;
+    display: flex;
+}
+.innerpic{
+    width: 100%;
+    height: 100%;
+}
+.bio-div{
+    height: 120px !important;
+}
+.img-div{
+    padding-left: 5% !important;
+    padding-top: 2.4% !important;
+}
+.footer4{
+    width: 100%;
+    color: rgb(4, 240, 4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+}
+.aboutouter{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+.aboutinner{
+    width: 75%;
+    color: rgb(4, 240, 4);
+    display: flex;
+    justify-content: center;
+    gap: 4%;
+    padding: 20px;
+}
+.innerleft{
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+.innerright{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(20, 20, 20);
+    border-radius: 10px;
+    padding: 20px;
+}
+.reciverpic{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+.bluetick{
+    color: blue;
+}
+.button4{
+    color: black;
+    font-weight: 700;
+    font-size: 13px;
+    background-color: rgb(4, 240, 4);
+    border: 2px solid rgb(4, 240, 4);
+    border-radius: 5px;
+    padding: 2px;
+}
+.button4:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+}
+
+
+/*
+html,body{
+    background-color:rgb(34, 33, 33);
+}
+#root{
+     background-color:rgb(34, 33, 33);
+}
+
+.navcon1{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: orangered;
+    background-color: black;
+    padding: 10px;
+}
+.navname{
+    width: 10%;
+    display: flex;
+    justify-content: center;
+}
+.navsearch{
+    width: 40%;
+    display: flex;
+    gap: 5px;
+}
+.search{
+    width: 75%;
+    border: 2px solid orangered;
+    border-radius: 5px;
+}
+.searchbox{
+    width: 100%;
+    height: 100%;
+}
+.button{
+    color: black;
+    font-weight: 600;
+    background-color: orangered;
+    border: 2px solid orangered;
+    border-radius: 5px;
+    padding: 5px;
+}
+.shipbutton{
+    height: 30px;
+    color: black;
+    font-weight: 600;
+    background-color: orangered;
+    border: 2px solid orangered;
+    border-radius: 5px;
+    margin-top: 15px;
+    margin-right: 12px;
+}
+.button:hover{
+    transform: scale(1.1);
+    font-weight: bold;
+}
+.button2{
+    color: black;
+    font-weight: 600;
+    font-size: small;
+    background-color: orangered;
+    border: 2px solid orangered;
+    border-radius: 5px;
+    padding: 3px;
+}
+.navitem{
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+}
+.count{
+    display: flex;
+}
+.countdiv{
+    width: 15px;
+    height: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: small;
+    font-weight: bolder;
+    border-radius: 50%;
+    color: black;
+    background-color: orangered;
+}
+.navcon2{
+    width: 100%;
+    display: flex;
+    justify-content:baseline;
+    gap: 30px;
+    color: orangered;
+    background-color: rgb(14, 14, 14);
+    padding: 5px;
+    padding-left: 70px;
+}
+.welmsg{
+    color: orangered;
+    padding-left: 12px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+.categorymsg{
+    color: black;
+    background-color: orangered;
+    padding-left: 5px;
+}
+.dropdown{
+    width: 100%;
+    background-color: black;
+    border: 1px solid orangered;
+    color: orangered;
+    padding: 5px;
+}
+.smallpics{
+    width: 33.60%;
+    display: flex;
+    background-color: black;
+    border: 1px solid orangered;
+    color: orangered;
+}
+.profilepic{
+    font-size: 70px;
+    color: orangered;
+}
+.outerdiv{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+#innerdivleft{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    align-items: center;
+    gap: 20px;
+    margin-top: 2%;
+}
+#innerdivleftinfo{
+    width: 38%;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    align-items: center;
+    gap: 20px;
+    margin-top: 2%;
+}
+#innerdivleftpayment{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    align-items: center;
+    gap: 20px;
+    margin-top: 2%;
+}
+#innerdivright{
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: orangered;
+    border-radius:5px;
+    gap: 5px;
+    margin-top: 2%;
+    margin-bottom: 4%;
+}
+#innerdivrightacc{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: orangered;
+    border-radius:5px;
+    gap: 5px;
+    margin-top: 2%;
+}
+#innerdivrightpayment{
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: orangered;
+    border-radius:5px;
+    gap: 5px;
+    margin-top: 2%;
+}
+#cards{
+    height: 100%;
+    width: 100%;
+}
+#carddetails1,#carddetails2,#carddetails3,#carddetails5,#carddetails6{
+    color: orangered;
+    background-color: rgb(20, 20, 20);
+    border-radius:5px;
+}
+#carddetails4{
+    color: orangered;
+    background-color: rgb(20, 20, 20);
+    border-radius:5px;
+}
+#cardphoto{
+    height: 250px;
+    width: 100%;
+}
+.innerdiv1{
+    width: 80%;
+}
+#upperdiv{
+    background-color: black;
+    border-radius: 5px;
+    border: 2px solid orangered;
+}
+#upperdivpics{
+    width: 100%;
+    background-color: black;
+    border-radius: 5px;
+    border: 2px solid orangered;
+}
+#lowerdiv{
+    width: 100%;
+    border: 2px solid orangered;
+}
+#lowerdiv1,#lowerdiv2,#lowerdiv3,#lowerdiv4,#lowerdiv5,#lowerdiv6{
+    color: orangered;
+    background-color: black;
+    border: 2px solid orangered;
+}
+#lowerdiv7{
+    color: orangered;
+    background-color: black;
+    border: 2px solid orangered;
+    display: flex;
+    justify-content: space-around;
+    font-size: large;
+}
+#lowerdiv1:hover,#lowerdiv2:hover,#lowerdiv3:hover,#lowerdiv4:hover,#lowerdiv5:hover{
+    transform: scale(1.1);
+}
+#lowerdiv6:hover{
+    color: black;
+    background-color: red;
+    font-weight: bold;
+
+}
+.onlinemode{
+    height: 20px;
+    width: 20px;
+    accent-color: orangered;
+    margin-right: 8px;
+}
+#div1,#div2,#div3,#div4,#div5{
+    color: orangered;
+    background-color: black;
+    border: 2px solid orangered;
+}
+.pricediv1{
+    font-size: 18px;
+}
+.pricediv2{   
+    font-weight: bold;
+}
+#buydiv{
+    color: black;
+    background-color: orangered;
+    border: 2px solid orangered;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+#buydiv2{
+    color: black;
+    background-color: orangered;
+    border: 2px solid orangered;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 5px;
+    width: 200px;
+    padding: 5px;
+}
+#buydiv:hover{
+    background-color: rgb(214, 61, 5);
+    font-size: 18px;
+}
+#buydiv2:hover{
+    background-color: rgb(214, 61, 5);
+    font-size: 19px;
+}
+.footer1{
+    width: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+    background-color: rgb(34, 34, 92);
+}
+.footer2{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(9, 9, 69);
+}
+.content{
+    width: 25%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+.footer3{
+    width: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: rgb(2, 2, 36);
+}
+.footer4{
+    width: 100%;
+    color: orangered;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+}
+.aboutouter{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+.aboutinner{
+    width: 80%;
+    color: orangered;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+.innerleft{
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+.innerright{
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(20, 20, 20);
+    border-radius: 10px;
+    padding: 20px;
+}
+.outerpicdiv{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+}
+.innerpicdiv{
+    width: 50%;
+    height: 100%;
+}
+.innersalepicdiv{
+    width: 100%;
+    height: 100%;
+}
+.innerpicsmall{
+    width: 100%;
+    height: 100%; 
+}
+.innerpicsmall:hover{
+    transform: scale(1.1);
+}
+.innerpicbig{
+    width: 100%;
+    height: 100%; 
+}
+.homecardsdiv{
+    width: 100%;
+    display: flex;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 8px;
+}
+.size{
+    color: orangered;
+    background-color:rgb(20, 20, 20);
+    border: 2px solid orangered;
+    border-radius: 4px;
+}
+#cartimg{
+    height: 100%;
+}
+.emptycart{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.icon{
+    margin-right: 6px;
+}
+.nav-link:hover{
+    transform: scale(1.1);
+}
+.myordersdiv{
+    display: flex;
+    gap: 35px;
+}
+.mywishlistdiv{
+    display: flex;
+    gap: 30px;
+}
+.mydetaildiv{
+    display: flex;
+    gap: 20px;
+}
+center{
+    font-size: xx-large;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+.userinfodiv{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    padding-left: 12px;
+    background-color: rgb(14, 14, 14);
+    border-radius: 7px;
+}
+#information1, #information2, #information3, #information4, #information5, #information6, #information7, #information8, #information9{
+    padding-bottom: 20px;
+}
+#infoname1, #infoname2, #infoname3, #infoname4, #infoname5, #infoname6, #infoname7, #infoname8, #infoname9{
+    font-weight: bold;
+}
+.homecate{
+    display: flex;
+    justify-content: space-between;
+}
+
+.heading{
+    width: 40%;
+    display: flex;
+    position: absolute;
+    top: 30vh;
+    margin-left: 28%;
+    color:white;
+    text-shadow: 1px 1px 2px rgb(23, 23, 23);
+    border-radius: 5px;
+    justify-content: center;
+    background-color:orangered;
+    border: 2px solid rgb(200, 55, 2);
+}
+.shipedit{
+    display: flex;
+    justify-content: space-between;
+}
+*/
