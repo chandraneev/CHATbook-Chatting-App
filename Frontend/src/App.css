@@ -178,7 +178,8 @@ html,body{
 }
 .icon5{
     color: red;
-    font-size: 35px;
+    font-size: 25px;
+    cursor: pointer;
 }
 .icon5:hover{
     transform: scale(1.1);
@@ -372,6 +373,11 @@ center{
     display: flex;
     justify-content: center;
     align-items: center;
+    cursor: pointer;
+}
+.myprofilepic:hover{
+    transform: scale(1.1);
+    font-weight: bold;
 }
 .myinfo{
     background-color: black;
@@ -610,8 +616,8 @@ center{
     height: 120px !important;
 }
 .img-div{
-    padding-left: 5% !important;
-    padding-top: 2.4% !important;
+    padding-left: 6% !important;
+    padding-top: 2.1% !important;
 }
 .footer4{
     width: 100%;

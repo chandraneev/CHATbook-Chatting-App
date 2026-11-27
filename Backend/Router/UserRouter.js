@@ -13,6 +13,7 @@ Router.get("/check-auth",checkauth,isLogin);
 Router.put("/edit-user-info", isLogin, Editvalidator, userController.Updateuser);
 Router.put("/edit-bio", isLogin, userController.Updatebio);
 Router.put("/edit-img", isLogin, upload.single("img"), userController.Updateimg);
+Router.delete("/edit-img", isLogin, userController.deleteimg);
 Router.post("/logout",userController.Logout);
 
 module.exports=Router;

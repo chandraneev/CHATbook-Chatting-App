@@ -2,7 +2,6 @@ import { useState, useContext, useRef } from 'react';
 import { Chattingstore } from "../Store/Chatting-store.jsx";
 import { Link, useNavigate } from "react-router-dom";
 import { GoFileSubmodule } from "react-icons/go";
-import { MdDelete } from "react-icons/md";
 
 function Editimg(){
     const navigate =useNavigate();
@@ -33,10 +32,9 @@ function Editimg(){
     <form onSubmit={handleuseredit}>
   <div className="row mb-3">
     <label className="col-sm-2 col-form-label">Profile Photo</label>
-    <div className="col-sm-8">
+    <div className="col-sm-9">
       <input type="file" className="form-control img-div" id="inputEmail3" accept="image/*" ref={imgRef}/>
     </div>
-    <label className="col-sm-2 col-form-label">< MdDelete className='icon5'/></label>
   </div>
   <button type="submit" className="button"><GoFileSubmodule className='icon'/>Submit</button>
 </form>

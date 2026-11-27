@@ -7,11 +7,12 @@ import Information from '../Components/Information.jsx';
 import { FaCircleInfo } from "react-icons/fa6";
 import { LuLogOut } from "react-icons/lu";
 import { FaEdit } from "react-icons/fa";
+import { MdDelete } from "react-icons/md";
 
 
 function Account (){
     const navigate =useNavigate();
-    let {userdata,handlelogout} = useContext(Chattingstore);
+    let {userdata,handlelogout,imgdelete} = useContext(Chattingstore);
 
     async function Logoutbtn(){
     const result = await handlelogout();
@@ -25,7 +26,7 @@ function Account (){
     <Navbar/>
     <div className='outerdiv'>
       <div className='innerdiv' id="innerdivleftinfo">
-        <div className="profilepicdiv"><div className="myprofilepic">
+        <div className="profilepicdiv"><div className="myprofilepic" onClick={()=> navigate("/edit-img")}>
           {userdata?.profileimg?.url ? (
             <img
                 src={userdata.profileimg.url}
@@ -36,7 +37,7 @@ function Account (){
             <MdAccountCircle className="icon3" />
         )}
           </div>
-          <FaEdit className='icon1' onClick={()=> navigate("/edit-img")}/>
+          < MdDelete className='icon5' onClick={()=>imgdelete()}/>
           </div>
         <div className='innerdiv1'id="upperdiv"> 
           <h3 className='welmsg'>Hello,</h3>

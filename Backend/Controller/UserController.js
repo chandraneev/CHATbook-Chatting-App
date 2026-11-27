@@ -82,6 +82,31 @@ exports.Updateimg = async(req, res)=>{
         res.status(200).json({message: "Profile picture updated successfully",user});
 };
 
+    exports.deleteimg = async (req, res) => {
+        const user = await User.findById(req.session.userid);
+
+        if (!user) {
+            return res.status(404).json({message: "User not found"});
+        }
+        if (!user.profileimg?.public_id) {
+            return res.status(400).json({message: "No profile picture found"});
+        }
+
+        await cloudinary.uploader.destroy(
+            user.profileimg.public_id
+        );
+
+        user.profileimg = {
+            url: "",
+            public_id: ""
+        };
+
+        await user.save();
+
+        res.status(200).json({message: "Profile picture deleted successfully",user});
+    }
+
+
 exports.Logout = async(req, res)=>{
    req.session.destroy((err)=>{
     if(err){

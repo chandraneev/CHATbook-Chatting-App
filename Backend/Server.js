@@ -9,7 +9,6 @@ const messageRoutes=require("./Router/MessageRouter");
 const contactRoutes=require("./Router/ContactRouter");
 const http = require("http");
 const initializeSocket = require("./Config/Socket");
-const MessageSocket = require("./Sockets/MessageSocket");
 
 const app= express();
 const server = http.createServer(app);

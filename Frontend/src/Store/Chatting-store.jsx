@@ -393,6 +393,21 @@ const Contactus=async(formdata)=>{
      }
     }
 
+    async function imgdelete() {
+        const res = await fetch(`${API_URL}/edit-img`,
+          {
+            method: "DELETE",
+            credentials: "include"
+        });
+        const data = await res.json();
+        if (res.ok) {
+            alert(data.message);
+            setuserdata(data.user);
+        } else {
+            alert(data.message);
+        }
+    }
+
     async function handlelogout() {
          const res = await fetch(`${API_URL}/logout`,{
             method:"POST",
@@ -412,7 +427,7 @@ const Contactus=async(formdata)=>{
             }
     }
 
-    return <Chattingstore.Provider value={{Registeruser,Loginuser,handlelogout,Updateuser,Bioedit,Searchusers,setreciverid,userdetail,Sendmessage,Contactus,imgedit,isloggedin,userdata,searchuser,userdetails,messages,conversations, onlineUsers}}>{children}</Chattingstore.Provider>
+    return <Chattingstore.Provider value={{Registeruser,Loginuser,handlelogout,Updateuser,Bioedit,Searchusers,setreciverid,userdetail,Sendmessage,Contactus,imgedit,imgdelete,isloggedin,userdata,searchuser,userdetails,messages,conversations, onlineUsers}}>{children}</Chattingstore.Provider>
 }
 
 /*
