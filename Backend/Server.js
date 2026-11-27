@@ -30,7 +30,7 @@ const sessionMiddleware = session({
         resave:false,
         saveUninitialized:false,
         store: MongoStore.create({mongoUrl: process.env.DB_PATH,}),
-        cookie:{ httpOnly:true, secure:true, sameSite:"none", maxAge: 24 * 60 * 60 * 1000,},
+        cookie:{  maxAge: 24 * 60 * 60 * 1000,},
     })
 
 app.use(sessionMiddleware);
@@ -58,4 +58,6 @@ const contactRoutes=require("./Router/ContactRouter");
 app.use(productRoutes);
 app.use(adminRoutes);
 app.use(contactRoutes);
+
+httpOnly:true, secure:true, sameSite:"none",
 */

@@ -144,16 +144,13 @@ html,body{
 }
 .welmsg{
     color: rgb(4, 240, 4);
-    
     padding-top: 4px;
     padding-bottom: 4px;
     text-align: center;
 }
 .welmsg1{
     color: rgb(4, 240, 4);
-    padding-left: 12px;
-    padding-top: 4px;
-    padding-bottom: 4px;
+    font-size: medium;
     white-space: normal;
 }
 .icon{
@@ -269,9 +266,6 @@ html,body{
     background-color: black;
     border: 2px solid rgb(4, 240, 4);
 }
-#lowerdiv1:hover{
-    transform: scale(1.1);
-}
 #lowerdiv6:hover{
     color: black;
     background-color: red;
@@ -342,7 +336,7 @@ center{
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 5%;
+    gap: 3%;
 }
 .userdiv{
     background-color: black;
@@ -424,6 +418,7 @@ center{
 .usersts2{
     color: red;
     margin-bottom: 0%;
+    font-size: small;
 }
 .line{
     width: 95%;

@@ -153,7 +153,7 @@ function Search (){
                                 (<MdAccountCircle className="icon3" />)}
                         </div>
                     <div className="mybio">
-                        <pre className="welmsg1"><b>{user.bio}</b></pre>
+                        <center><pre className="welmsg1"><b>{user.bio}</b></pre></center>
                     </div>
                     <div className="myinfo">
                         <pre className="welmsg1"><b className="highlt">Name:</b>        {user.firstname} {user.lastname}</pre>
